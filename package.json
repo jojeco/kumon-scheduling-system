@@ -21,21 +21,19 @@
     "nodemon": "^3.1.9"
   },
   "overrides": {
-    "@grpc/grpc-js": "1.14.4",
+    "@grpc/grpc-js": "1.14.7",
     "@protobufjs/utf8": "1.1.2",
     "@tootallnate/once": "3.0.1",
-    "body-parser": "2.3.0",
-    "brace-expansion": "5.0.8",
-    "fast-xml-parser": "5.10.1",
+    "brace-expansion": "5.0.13",
+    "fast-xml-parser": "5.12.1",
     "form-data": "4.0.6",
     "jws": "4.0.1",
-    "minimatch": "10.2.5",
+    "minimatch": "11.0.13",
     "node-forge": "1.4.0",
-    "path-to-regexp": "8.4.2",
     "picomatch": "4.0.5",
-    "protobufjs": "8.7.1",
-    "qs": "6.15.3",
+    "protobufjs": "8.8.1",
+    "qs": "6.16.3",
     "uuid": "14.0.1",
-    "websocket-driver": "0.7.5"
+    "websocket-driver": "0.8.3"
   }
 }
