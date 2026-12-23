@@ -40,11 +40,7 @@ node server.js
 ```
 
 **Frontend:**
-```bash
-cd frontend
-npm install
-npm start
-```
+The React client is kept in a separate repository; the `frontend` entry here is only a pointer to a commit of it.
 
 ## API
 
